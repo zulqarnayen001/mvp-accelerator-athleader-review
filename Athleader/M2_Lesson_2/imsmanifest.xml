@@ -37,6 +37,8 @@
       <file href="assets/fonts/Montserrat-LICENSE.txt"/>
       <file href="assets/fonts/Montserrat-VF.ttf"/>
       <file href="assets/mark.svg"/>
+      <file href="assets/my90_cover.jpg"/>
+      <file href="assets/my90_print_cover.jpg"/>
       <file href="assets/photos/ai_celebration_team.jpg"/>
       <file href="assets/photos/ai_focus_eyes.jpg"/>
       <file href="assets/photos/ai_pc_coach_walk.jpg"/>
@@ -60,8 +62,6 @@
       <file href="assets/posters/p2_6.jpg"/>
       <file href="assets/posters/pro_mannino.jpg"/>
       <file href="assets/pro_mannino.jpg"/>
-      <file href="assets/scorecard_cover.jpg"/>
-      <file href="assets/scorecard_example_cover.jpg"/>
       <file href="assets/star.svg"/>
       <file href="audio/ci_a.mp3"/>
       <file href="audio/ci_a_L2.mp3"/>
@@ -160,10 +160,12 @@
       <file href="lomCustom.xsd"/>
       <file href="lomLoose.xsd"/>
       <file href="lomStrict.xsd"/>
-      <file href="resources/90-Day_Way_Core_4_Scorecard.pdf"/>
-      <file href="resources/90-Day_Way_Core_4_Scorecard_Example.pdf"/>
       <file href="resources/Athleader_Playbook_Lesson2.pdf"/>
       <file href="resources/Commitment_and_Starting_Line_Agenda.pdf"/>
+      <file href="resources/My_90-Day_Way_Scorecard.pdf"/>
+      <file href="resources/My_90-Day_Way_Scorecard_Print.pdf"/>
+      <file href="resources/Pattern_Under_Pressure_Reflection_Guide.pdf"/>
+      <file href="resources/Pattern_Under_Pressure_Reflection_Guide_Print.pdf"/>
       <file href="unique/loose.xsd"/>
       <file href="unique/strict.xsd"/>
       <file href="vocab/custom.xsd"/>
